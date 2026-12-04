@@ -1,4 +1,5 @@
 import random
+import time
 
 class Dice:
     def __init__(self, sides=6):
@@ -20,6 +21,8 @@ while True:
 
         dice = Dice(sides)
         result = dice.roll()
+        print("Rolling the dice...")
+        time.sleep(1)
         print(f"You rolled a: {result}!!")
 
     elif choice == 'n':
