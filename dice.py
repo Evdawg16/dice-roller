@@ -11,7 +11,14 @@ while True:
     choice = input("Roll a dice?? (y/n): ")
     
     if choice == 'y':
-        dice = Dice()
+        print("How many sides do you want for your dice?? (defualt option is 6): ")
+        sides_input = input()
+        if sides_input.isdigit():
+            sides = int(sides_input)
+        else:
+            sides = 6
+
+        dice = Dice(sides)
         result = dice.roll()
         print(f"You rolled a: {result}!!")
 
