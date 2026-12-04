@@ -1,1 +1,2 @@
-Simple Python 6-sided "dice roller" program.
+simple python "dice rolling" program
+includes support for any number-sided dice
